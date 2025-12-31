@@ -7,3 +7,7 @@ Working tree for a web. Scratch notes for a small helper.
 Timeouts are in milliseconds.
 
 Updated 11.
+
+## Layout
+
+Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
