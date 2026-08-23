@@ -11,3 +11,7 @@ Updated 11.
 ## Layout
 
 Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
+
+## Config
+
+Defaults live in `config.json` when that file exists.
